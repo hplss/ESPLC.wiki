@@ -10,7 +10,9 @@ IE: If a toggle switch (SW1) is low when it should be HIGH for a statement to be
 <br>
 As seen here, if SW1 is LOW (assuming a normally open switch), then OUTPUT1 is LOW.
 <br>
-
+Note that the case of letters does not (currently) matter when programming the logic script, as all characters are re-interpreted to be upper-case.
+<br>
+Spaces are also removed by the parser, and thus have no impact on the script. 
 ***
 
 ### Operator '[]' - Arguments Operator
