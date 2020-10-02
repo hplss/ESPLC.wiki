@@ -1,1 +1,2 @@
-Welcome to the ESPLC wiki!
+This is the ESPLC Wiki page.
+Here, there is a catalogue detailing all functionality as it relates to the current ESPLC release.
