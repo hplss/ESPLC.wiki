@@ -1,8 +1,7 @@
 # Table of Contents
-1. [Setting Up](#example)
-2. [Web UI](#example2)
-3. [Third Example](#third-example)
-4. [Fourth Example](#fourth-examplehttpwwwfourthexamplecom)
+1. [Setting Up](Setting-Up)
+2. [Web UI](Web-UI)
+3. [Programming and Syntax](Programming-And-Syntax)
 
 This is the ESPLC Wiki page.
 Here, there is a catalogue detailing all functionality as it relates to the current ESPLC release.
