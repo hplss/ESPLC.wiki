@@ -4,6 +4,13 @@
 <li><a href="#PLC-Logic-Script">PLC Logic Script</a></li>
 <li><a href="#PLC-Object-Status">PLC Object Status</a></li>
 <li><a href="#System-Configuration">System Configuration</a></li>
+<ul>
+<li><a href="#device-specific-settings">Device Specific Settings</a></li>
+<li><a href="#system-security">System Security</a></li>
+<li><a href="#wi-fi-network-settings">Wi-Fi Network Settings</a></li>
+<li><a href="#remote-esplc-settings">Remote ESPLC Settings</a></li>
+<li><a href="#system-time-settings">System Time Settings</a></li>
+</ul>
 <li><a href="#Firmware-Update">Firmware Update</a></li>
 </ul>
 
