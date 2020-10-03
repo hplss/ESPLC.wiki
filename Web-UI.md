@@ -102,10 +102,14 @@ Below are a list of settings, along with their descriptors.
 ### System Time Settings
 
 <ul><dl>
-<dt><li></li></dt>
-<dd></dd>
-<dt><li></li></dt>
-<dd></dd>
+<dt><li>Enable NIST Time Updating</li></dt>
+<dd>If checked, the ESPLC device will attempt to connect to a remote time server (internet access required) and update its local clock to the time that is reported by the time server.</dd>
+<dt><li>NIST Time Update Server</li></dt>
+<dd>This is the hostname of the time server (default: 'time.nist.gov').</dd>
+<dt><li>Time Server Port</li></dt>
+<dd>This is the network port that the time server accepts requests on.</dd>
+<dt><li>NIST Time Update Frequency</li></dt>
+<dd>This is the update frequency that time updates are requested on (with variable units of time). It should be noted that most time server hosts recommend that updates not be requested too often, as it creates unnecessary burden on their servers. </dd>
 </dl></ul>
 
 ***
