@@ -1,6 +1,7 @@
 # Table of Contents
 
 <ul>
+<li><a href="About">About ESPLC</a></li>
 <li><a href="Setting-Up">Setting Up</a></li>
 <li><a href="Web-UI">Web UI</a></li>
 <li><a href="Programming-And-Syntax">Programming and Syntax</a></li>
