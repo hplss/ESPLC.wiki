@@ -1,5 +1,6 @@
 Logical Ladder Objects are objects that are used to perform logic operations and calculations within a logic script. These objects may contain within them several variables that are accessible to other objects within the script.
 <br>
+
 ***
 
 # Inputs
@@ -21,19 +22,19 @@ Variable objects represent containers for storing data that can be shared betwee
 # Timers
 Timers represent a programming object that performs an action after a given time has been reached.
 ### Timer Sub-types:
-<ul>
-<li><b>TOF</b> - Timer Off</li>
-<li><b>TON</b> - Timer On (Default)</li>
-</ul>
+<ul><dl>
+<li><dt><b>TOF</b> - Timer Off</dt></li> <dd>Timer outputs logic HIGH until accumulator value reaches or exceeds the preset value, then LOW.</dd>
+<li><dt><b>TON</b> - Timer On (Default)</dt></li> <dd>Timer outputs logic LOW until accumulator value reaches or exceeds the preset value, then HIGH.</dd>
+</dl></ul>
 
 ### Available Bits:
-<ul>
-<li><b>TT</b> - Timer Timing</li>
-<li><b>EN</b> - Timer Enabled</li>
-<li><b>DN</b> - Timer Done</li>
-<li><b>ACC</b> - Timer Accumulator</li>
-<li><b>PRE</b> - Timer Preset</li>
-</ul>
+<ul><dl>
+<li><dt><b>TT</b> - Timer Timing</dt></li> <dd>Boolean Value - HIGH when timer is counting (not done).</dd>
+<li><dt><b>EN</b> - Timer Enabled</dt></li> <dd>Boolean Value - HIGH when the timer has HIGH line state inputted into it.</dd>
+<li><dt><b>DN</b> - Timer Done</dt></li> <dd>Boolean Value - HIGH when the timer has reached its defined timer value.</dd>
+<li><dt><b>ACC</b> - Timer Accumulator</dt></li> <dd>Integer Value - Represents the amount of elapsed time (in ms) since the timer has had a HIGH line state inputted.</dd>
+<li><dt><b>PRE</b> - Timer Preset</dt></li> <dd>Integer Value - Represents the time value (in ms) that the timer must reach before activating.</dd>
+</ul></dl>
 
 ***
 
@@ -41,18 +42,18 @@ Timers represent a programming object that performs an action after a given time
 Counter type objects count the number of high pulses (high line states) that are inputted, and output HIGH once the defined criteria are met (IE: Once a number of pulses have been counted).
 
 ### Counter Sub-types:
-<ul>
-<li><b>CTU</b> - Count-up timer.</li>
-<li><b>CTD</b> - Count-down timer.</li>
-</ul>
+<ul><dl>
+<li><dt><b>CTU</b> - Count-up timer.</li></dt> <dd>Count up timers start at a certain accumulator value (typically 0) and count up for each input pulse from the line state. Once the accumulator value reaches or exceeds the preset value, the timer is "done".</dd>
+<li><dt><b>CTD</b> - Count-down timer.</li></dt> <dd>Count down timers start at a certain accumulator value and count down for each input pulse from the line state. Once the accumulator value reaches or falls below the preset value, the timer is "done".</dd>
+</ul></dl>
 
 ### Available Bits:
 
-<ul>
-<li><b>DN</b> - Counter done.</li>
-<li><b>ACC</b> - Counter accumulator.</li>
-<li><b>PRE</b> - Counter preset value.</li>
-</ul>
+<ul><dl>
+<li><dt><b>DN</b> - Counter done.</dt></li> <dd>Boolean Value - HIGH when the counter has reached its defined counter value</dd>
+<li><dt><b>ACC</b> - Counter accumulator.</dt></li> <dd>Numeric Value - Represents the value that the counter has currently counted up to.</dd>
+<li><dt><b>PRE</b> - Counter preset value.</dt></li> <dd>Numeric Value - Represents the value that the counter must reach in order to activate.</dd>
+</ul></dl>
 
 ***
 # Math
