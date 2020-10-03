@@ -1,5 +1,15 @@
+# Table of Contents
+
+<ul>
+<li><a href="#Inputs">Inputs</a></li>
+<li><a href="#Outputs">Outputs</a></li>
+<li><a href="#Variables">Variables</a></li>
+<li><a href="#Timers">Timers</a></li>
+<li><a href="#Counters">Counters</a></li>
+<li><a href="#Math">Math</a></li>
+</ul>
+
 Logical Ladder Objects are objects that are used to perform logic operations and calculations within a logic script. These objects may contain within them several variables that are accessible to other objects within the script.
-<br>
 
 ***
 
