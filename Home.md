@@ -1,8 +1,8 @@
 # Table of Contents
 
 <ul>
-<li><a href="../Setting-Up">Setting Up</a></li>
-<li><a href="../Web-UI">Web UI</a></li>
+<li><a href="Setting-Up">Setting Up</a></li>
+<li><a href="Web-UI">Web UI</a></li>
 <li><a href="Programming-And-Syntax">Programming and Syntax</a></li>
 <ul>
 <li><a href="Ladder-Objects-(Logical)">Ladder Objects (Logical)</a></li>
