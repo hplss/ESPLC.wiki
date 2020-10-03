@@ -111,7 +111,8 @@ Below are a list of settings, along with their descriptors.
 ***
 
 # Firmware Update
-This page is intended to allow a user to update the device firmware over the network.
+This page is intended to allow a user to update the device firmware over the network. Currently, there is no status indicator show update progress, etc. Currently, if a user begins updating the firmware with this method, the only indication that the process has completed is the return of a "Page could not load" screen on their browser. This does not necessarily indicate that the update has failed. Possible refining of this feature may be pursued in future updates. 
+
 ### Available Fields
 File browser, allowing for file type '.bin'.
 
