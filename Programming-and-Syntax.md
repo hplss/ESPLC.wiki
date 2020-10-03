@@ -1,4 +1,18 @@
-# Syntax
+# Table of Contents 
+
+<ul>
+<li><a href="#programming-syntax">Programming Syntax</a></li>
+<li><a href="#operator----arguments-operator">Operator '[]' - Arguments</a></li>
+<li><a href="#operator----assignment-operator">Operator '=' - Assignment</a></li>
+<li><a href="#operator----and-operator">Operator '*' - AND</a></li>
+<li><a href="#operator----or-operator">Operator '+' - OR</a></li>  
+<li><a href="#operator----nest-operator">Operator '()' - Nest</a></li>  
+<li><a href="#operator----bit-operator">Operator '.' - Bit</a></li>  
+</ul>
+
+***
+
+# Programming Syntax
 The PLC Logic script can be thought of as a series of rungs in a ladder. Each line of code represents an individual rung, and is its own "logic statement". Each logic statement performs a series of comparison operations, and then executes an action based on the final outcome of those calculations.
 <br>
 Syntactically, the logic flow reads from left to right through a given logic statement. The first object in a given "rung" always begins with an initial "line state" of logic HIGH (or 1), and subsequently determines of the line state should change based on its given operating parameters.
@@ -49,7 +63,7 @@ Here, either SW1 OR (SW2 AND SW3) must output logic HIGH before OUTPUT1 is HIGH.
 
 ***
 
-### operator '()' - Nest Operator 
+### Operator '()' - Nest Operator 
 Currently, ESPLC supports multiple tiers of nested logic statements. 
 Example: `SW1*(SW2+SW3*(SW4*SW5))=OUTPUT1`
 <br>
@@ -64,6 +78,4 @@ Example: `TIMER1[TIMER,1000]` -- Initialize a timer (TIMER ON by default) with a
 `TIMER1.DN=OUTPUT1`
 <br>
 When TIMER1.DN is HIGH (greater than 0), OUTPUT1 is set to logic HIGH.
-
-
 
