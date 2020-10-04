@@ -11,8 +11,6 @@ ESLPC does not require a user to understand the nuances that exist with advanced
 
 # Project Goals
 
--- WIP 
-
 <ol>
 <li>To provide a system that applies to the widest range of uses possible, encapsulating any functionality that is needed to develop nearly any system.</li>
 <li>To provide a system that requires no proprietary software to facilitate user interaction. Anything with a modern web browser can access an ESPLC device.</li>
