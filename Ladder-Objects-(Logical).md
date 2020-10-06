@@ -7,6 +7,7 @@
 <li><a href="#Timers">Timers</a></li>
 <li><a href="#Counters">Counters</a></li>
 <li><a href="#Math">Math</a></li>
+<li><a href="#ONS">ONS</a></li>
 </ul>
 
 Logical Ladder Objects are objects that are used to perform logic operations and calculations within a logic script. These objects may contain within them several variables that are accessible to other objects within the script.
@@ -76,3 +77,7 @@ Math objects are capable of performing a variety of different operations based o
 <li><b>TAN</b> - Tangent operation block.<br></li>
 <li><b>MOV</b> - Move block.<br></li>
 </ul>
+
+***
+# ONS
+ONS (oneshot) objects are used to enable a HIGH signal (pulse) for a single scan cycle followed by a LOW signal until reset. These objects are declared inline in conjunction with other objects. This object has yet to be fully implemented.
