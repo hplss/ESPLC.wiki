@@ -68,7 +68,7 @@ Counter type objects count the number of high pulses (high line states) that are
 
 ***
 # Math
-Math objects are capable of performing a variety of different operations based on the type of math object being used. These objects have yet to be fully implemented.
+Math objects are capable of performing a variety of different operations based on the type of math object being used. These include both standard math operations and comparison operations. These objects have yet to be fully implemented.
 
 ### Available Math Objects:
 <ul>
@@ -76,6 +76,15 @@ Math objects are capable of performing a variety of different operations based o
 <li><b>COS</b> - Cosine operation block.<br></li>
 <li><b>TAN</b> - Tangent operation block.<br></li>
 <li><b>MOV</b> - Move block.<br></li>
+</ul>
+
+### Available Comparison Objects:
+<ul>
+<li><b>LES</b> - Less-than operation block.<br></li>
+<li><b>LEQ</b> - Less-than-or-equal-to operation block.<br></li>
+<li><b>GRT</b> - Greater-than operation block.<br></li>
+<li><b>GRQ</b> - Greater-than-or-equal-to operation block.<br></li>
+<li><b>EQ</b> - Equal-to operation block.<br></li>
 </ul>
 
 ***
