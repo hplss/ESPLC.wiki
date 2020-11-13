@@ -89,4 +89,4 @@ Math objects are capable of performing a variety of different operations based o
 
 ***
 # ONS
-ONS (oneshot) objects are used to enable a HIGH signal (pulse) for a single scan cycle followed by a LOW signal until reset. These objects are declared inline in conjunction with other objects. This object has yet to be fully implemented.
+ONS (oneshot) objects are used to enable a HIGH signal (pulse) for a single scan cycle followed by a LOW signal until reset. These objects are declared inline in conjunction with other objects. 
