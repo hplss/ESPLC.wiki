@@ -24,6 +24,6 @@
 <ol>
 <li>Download the ESPLC project files by cloning the repository onto your device. Open the project folder in VSCode.
 <li>Compile the files by selecting 'Build' at the bottom of the window. This button is denoted by a checkmark.
-<li>After building, the program must be uploaded to the board using the 'Upload' bottom at the bottom of the window. This is denoted by a right-facing arrow. ***NOTE: For successful communication to occur you may need to hold down the BOOT button on your ESP32 board. This is the only other button on the board besides ENABLE.**
+<li>After building, the program must be uploaded to the board using the 'Upload' button at the bottom of the window. This is denoted by a right-facing arrow. ***NOTE: For successful communication to occur you may need to hold down the BOOT button on your ESP32 board. This is the only other button on the board besides ENABLE.**
 <li>After a successful upload, the board is ready to receive logic scripts via the web interface.
 </ol>
